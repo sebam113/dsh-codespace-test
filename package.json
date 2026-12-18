@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
-    "cv": "node scripts/generate-cv.mjs"
+    "cv": "node scripts/generate-cv.mjs",
+    "og": "node scripts/generate-og.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -16,6 +17,8 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^5.2.0",
+    "pdfkit": "^0.21.0",
+    "sharp": "^0.35.6",
     "vite": "^7.3.8"
   }
 }

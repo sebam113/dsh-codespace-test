@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Sebastián Morales — Desarrollador Web Junior. Orientado a Full Stack, backend y bases de datos SQL. Stack: HTML, CSS, JavaScript, React, Python, FastAPI, SQL, PostgreSQL. Córdoba, Argentina. Disponible para posiciones Junior, Trainee o pasantía y proyectos freelance."
+    />
+    <title>Sebastián Morales — Desarrollador Web Junior</title>
+
+    <!-- Favicon SVG -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph y Twitter Card -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Sebastián Morales — Desarrollador Web Junior" />
+    <meta
+      property="og:description"
+      content="Portafolio profesional de Sebastián Morales, Desarrollador Web Junior orientado a Full Stack, backend y bases de datos SQL. Córdoba, Argentina."
+    />
+    <meta property="og:url" content="https://portafolio-ecru-three.vercel.app/" />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:locale" content="es_AR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sebastián Morales — Desarrollador Web Junior" />
+    <meta
+      name="twitter:description"
+      content="Portafolio profesional de Sebastián Morales, Desarrollador Web Junior orientado a Full Stack, backend y bases de datos SQL."
+    />
+    <meta name="twitter:url" content="https://portafolio-ecru-three.vercel.app/" />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <!-- URL canónica (dominio de Vercel hasta confirmar uno definitivo) -->
+    <link rel="canonical" href="https://portafolio-ecru-three.vercel.app/" />
+
+    <!-- JSON-LD: schema.org/Person con solo datos confirmados -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sebastián Morales",
+        "jobTitle": "Desarrollador Web Junior",
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "React", "Python", "FastAPI", "SQL", "PostgreSQL", "Neon", "Git", "GitHub", "Vercel", "Render"],
+        "url": "https://portafolio-ecru-three.vercel.app/",
+        "sameAs": ["https://github.com/sebam113"],
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Teclab"
+        }
+      }
+    </script>
+
+    <!-- Script de tema anti-FOUC: aplica data-theme antes del primer pintado -->
+    <script>
+      (function () {
+        var stored;
+        try {
+          stored = localStorage.getItem('theme');
+        } catch (e) {
+          stored = null;
+        }
+        if (stored === 'light' || stored === 'dark') {
+          document.documentElement.setAttribute('data-theme', stored);
+        } else if (
+          !stored &&
+          window.matchMedia &&
+          window.matchMedia('(prefers-color-scheme: dark)').matches
+        ) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+
+    <!-- Marcador donde se inyecta el HTML pre-renderizado en el build -->
+    <!--app-html-->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/entry-client.jsx"></script>
+  </body>
+</html>

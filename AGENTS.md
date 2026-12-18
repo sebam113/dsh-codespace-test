@@ -4,8 +4,8 @@ Este archivo define **cómo** se trabaja en el repositorio. Los requisitos está
 
 ## 1. Estado del proyecto
 
-- **Etapa actual: 1 (andamiaje y datos).** La Etapa 0 (documentación) está completa y aprobada por el usuario. Se construye `package.json`, `vite.config.js`, `index.html`, `src/` y `src/content/`.
-- La Etapa 2 comienza tras revisión del usuario de la Etapa 1.
+- **Etapa actual: 5 (QA final y despliegue).** Etapas 0-4 completadas: documentación, andamiaje Vite+React, pre-renderizado, tema, menú móvil accesible, archivos estáticos, CV PDF, OG image, SEO. Falta: QA final (Lighthouse/axe si se instalan, enlaces, consola) y despliegue en Vercel.
+- El despliegue requiere aprobación del usuario: no pushear a `sebam113/portafolio` ni vincular Vercel sin decidirlo.
 - El usuario quiere **comprender, auditar y defender** el proyecto: toda decisión debe ser explicable y proporcional.
 
 ## 2. Mapa de documentación (evitar duplicar)

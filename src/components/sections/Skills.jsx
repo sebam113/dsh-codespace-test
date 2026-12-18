@@ -1,14 +1,7 @@
-// Skills: sección Habilidades técnicas. Agrupadas por categoría, cada ítem con estado textual.
+// Skills: sección Habilidades técnicas. Agrupadas por categoría, solo nombres de tecnologías.
 
 import { Section } from '../layout/Section';
-import { Badge } from '../ui/Badge';
-import { Chip } from '../ui/Chip';
 import { skills } from '../../content/skills';
-
-const STATUS_TONE = {
-  'Experiencia práctica': 'accent',
-  'En aprendizaje': 'warn',
-};
 
 export function Skills() {
   return (
@@ -19,12 +12,9 @@ export function Skills() {
             <h4 className="skills__category">{group.category}</h4>
             <div className="skills__items">
               {group.items.map((item) => (
-                <div key={item.name} className="skills__item">
-                  <span className="skills__name">{item.name}</span>
-                  <Badge tone={STATUS_TONE[item.status] || 'neutral'}>
-                    {item.status}
-                  </Badge>
-                </div>
+                <span key={item.name} className="skills__name">
+                  {item.name}
+                </span>
               ))}
             </div>
           </div>
